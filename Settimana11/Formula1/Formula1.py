@@ -56,10 +56,11 @@ def massimo(dizionario):
         
 
 risultati = elabora_file(file)
+print(risultati)
 più_giri_veloci = pilota_veloce(risultati)
 pilota = massimo(più_giri_veloci)
 print(f"Il maggior numero di giri veloci è {pilota[1]}, ottenuto da: {pilota[0]}")
 
 ritiri = team_più_ritirato(risultati)
 team = massimo(ritiri)
-print(f"Il maggior numero di ririti è {team[1]}, ottenuto da: {team[0]}")
+print(f"Il maggior numero di ririti è {team[1]}, ottenuto da: {team[0]}")èl
